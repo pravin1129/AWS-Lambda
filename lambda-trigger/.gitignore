@@ -1,0 +1,65 @@
+# ===========================
+# Python
+# ===========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Virtual Environment
+.venv/
+venv/
+env/
+ENV/
+
+# ===========================
+# Terraform
+# ===========================
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Variable files (may contain secrets)
+*.tfvars
+*.tfvars.json
+
+# ===========================
+# AWS Lambda
+# ===========================
+package/
+lambda.zip
+
+# ===========================
+# IDE
+# ===========================
+.vscode/
+.idea/
+*.iml
+
+# ===========================
+# Operating System
+# ===========================
+.DS_Store
+Thumbs.db
+
+# ===========================
+# Logs
+# ===========================
+*.log
+
+# ===========================
+# Environment Variables
+# ===========================
+.env
+.env.*
